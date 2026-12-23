@@ -25,11 +25,11 @@ vim.cmd.colorscheme('spore')
 
 There are the default colorscheme and 3 desaturation variants:
 
-| spore                   | spore-soft        |
+| default                 | soft              |
 | ----------------------- | ----------------- |
 | ![Default][default_img] | ![Soft][soft_img] |
 
-| spore-softer          | spore-softest           |
+| softer                | softest                 |
 | --------------------- | ----------------------- |
 | ![Softer][softer_img] | ![Softest][softest_img] |
 
