@@ -306,7 +306,7 @@ M.build = function(opts)
         MiniPickNormal = { link = 'NormalFloat' },
         MiniPickPreviewLine = { link = 'CursorLine' },
         MiniPickPreviewRegion = { link = 'IncSearch' },
-        MiniPickPrompt = { bg = c.bg },
+        MiniPickPrompt = { link = 'NormalFloat' },
         MiniPickPromptCaret = { fg = c.tree },
         MiniPickPromptPrefix = { fg = c.tree },
 
