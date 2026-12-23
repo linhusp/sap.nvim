@@ -279,9 +279,14 @@ M.build = function(opts)
         ['@tag.delimiter'] = { link = 'Delimiter' },
 
         -- Specifics
+        ['@tag.kdl'] = { link = 'Keyword' },
+        ['@constructor.lua'] = { link = 'Function' },
+        ['@markup.raw.markdown_inline'] = { fg = c.special, bg = c.bg1 },
         netrwSymlink = { fg = c.moss },
         netrwExe = { fg = c.grass },
-        ['@constructor.lua'] = { link = 'Delimiter' },
+        fishEscapedNl = { link = 'Special' },
+        pythonBuiltin = { link = 'Special' },
+        pythonAttribute = { link = 'Function' },
 
         -- Plugins ---------------------------------------------------
         -- indenmini
