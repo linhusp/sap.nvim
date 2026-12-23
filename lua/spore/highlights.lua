@@ -230,6 +230,52 @@ M.build = function(c)
         netrwSymlink = { fg = c.moss },
         netrwExe = { fg = c.grass },
         ['@constructor.lua'] = { link = 'Delimiter' },
+
+        -- Plugins ---------------------------------------------------
+        -- indenmini
+        IndentLine = { fg = c.shade },
+        IndentLineCurrent = { fg = c.moss },
+
+        -- gitsigns
+        GitSignsAdd = { link = 'Added' },
+        GitSignsChange = { link = 'Changed' },
+        GitSignsDelete = { link = 'Removed' },
+
+        -- mini.pick
+        MiniPickBorder = { link = 'FloatBorder' },
+        MiniPickBorderBusy = { link = 'DiagnosticFloatingWarn' },
+        MiniPickBorderText = { link = 'FloatTitle' },
+        MiniPickCursor = { nocombine = true, blend = 100 },
+        MiniPickIconDirectory = { link = 'Directory' },
+        MiniPickIconFile = { link = 'MiniPickNormal' },
+        MiniPickHeader = { link = 'DiagnosticFloatingHint' },
+        MiniPickMatchCurrent = { link = 'PmenuSel' },
+        MiniPickMatchRanges = { link = 'PmenuMatch' },
+        MiniPickNormal = { link = 'NormalFloat' },
+        MiniPickPreviewLine = { link = 'CursorLine' },
+        MiniPickPreviewRegion = { link = 'IncSearch' },
+        MiniPickPrompt = { bg = c.bg },
+        MiniPickPromptCaret = { fg = c.tree },
+        MiniPickPromptPrefix = { fg = c.tree },
+
+        -- blink.cmp
+        BlinkCmpMenu = { link = 'Pmenu' },
+        BlinkCmpMenuBorder = { link = 'PmenuBorder' },
+        BlinkCmpMenuSelection = { link = 'PmenuSel' },
+        BlinkCmpScrollBarThumb = { link = 'PmenuThumb' },
+        BlinkCmpScrollBarGutter = { link = 'PmenuSbar' },
+        BlinkCmpLabel = { link = 'Pmenu' },
+        BlinkCmpLabelDeprecated = { link = 'PmenuExtra' },
+        BlinkCmpLabelMatch = { link = 'PmenuMatch' },
+        BlinkCmpLabelDetail = { link = 'PmenuExtra' },
+        BlinkCmpLabelDescription = { link = 'PmenuExtra' },
+        BlinkCmpKind = { link = 'PmenuKind' },
+        BlinkCmpSource = { link = 'PmenuExtra' },
+        BlinkCmpDoc = { link = 'NormalFloat' },
+        BlinkCmpDocBorder = { link = 'FloatBorder' },
+        BlinkCmpDocCursorline = { link = 'Visual' },
+        BlinkCmpSignatureHelp = { link = 'NormalFloat' },
+        BlinkCmpSignatureHelpBorder = { link = 'FloatBorder' },
     }
 end
 
