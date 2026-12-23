@@ -329,6 +329,22 @@ M.build = function(opts)
         BlinkCmpDocCursorline = { link = 'Visual' },
         BlinkCmpSignatureHelp = { link = 'NormalFloat' },
         BlinkCmpSignatureHelpBorder = { link = 'FloatBorder' },
+
+        -- mason
+        MasonHeader = { link = 'Title' },
+        MasonHeaderSecondary = { link = 'Directory' },
+        MasonHeading = { link = 'Title' },
+        MasonHighlight = { fg = c.tree },
+        MasonHighlightSecondary = { fg = c.tree },
+        MasonHighlightBlock = { link = 'PmenuSel' },
+        MasonHighlightBlockBold = { link = 'PmenuSel' },
+        MasonHighlightBlockSecondary = { link = 'PmenuSel' },
+        MasonHighlightBlockBoldSecondary = { link = 'PmenuSel' },
+        MasonMuted = { link = 'String' },
+        MasonMutedBlock = { link = 'MasonHighlight' },
+        MasonMutedBlockBold = { link = 'MasonMuted' },
+        MasonError = { link = 'DiagnosticError' },
+        MasonWarning = { link = 'DiagnosticWarn' },
     }
 end
 

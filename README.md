@@ -41,6 +41,7 @@ The main focus is for treesitter and lsp highlightings. But I will sometimes add
 - [gitsigns](https://github.com/lewis6991/gitsigns.nvim)
 - [mini.pick](https://github.com/nvim-mini/mini.nvim/blob/main/readmes/mini-pick.md)
 - [blink.cmp](https://github.com/Saghen/blink.cmp)
+- mason.nvim
 
 ## Inspirations
 
