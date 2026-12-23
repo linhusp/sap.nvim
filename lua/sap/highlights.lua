@@ -202,9 +202,6 @@ M.build = function(opts)
         DiagnosticDeprecated = { strikethrough = true },
         DiagnosticUnnecessary = { underline = true },
 
-        -- Text
-        Bold = { bold = true },
-
         -- Treesitter
         ['@variable'] = { link = 'Identifier' },
         ['@variable.builtin'] = { link = 'Special' },
