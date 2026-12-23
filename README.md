@@ -25,12 +25,12 @@ vim.cmd.colorscheme('sap')
 
 There are the default colorscheme and 3 desaturation variants:
 
-| default                 | soft              |
-| ----------------------- | ----------------- |
+|         default         |       soft        |
+| :---------------------: | :---------------: |
 | ![Default][default_img] | ![Soft][soft_img] |
 
-| softer                | softest                 |
-| --------------------- | ----------------------- |
+|        softer         |         softest         |
+| :-------------------: | :---------------------: |
 | ![Softer][softer_img] | ![Softest][softest_img] |
 
 ## Plugins support
