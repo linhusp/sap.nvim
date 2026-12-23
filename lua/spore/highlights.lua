@@ -1,6 +1,62 @@
+local color_shifter = require('spore.utils')
 local M = {}
 
-M.build = function(c)
+M.build = function(opts)
+    local colors = {
+        bg = '#151e1c',
+        fg = '#b6a677',
+        clay = '#bb7744',
+        grass = '#78834b',
+        sand = '#b8944e',
+        tree = '#5f875f',
+        rock = '#77644b',
+        seed = '#a18456',
+        moss = '#7c8b6d',
+        bark = '#6a6a60',
+        shade = '#45473e',
+
+        bg1 = '#122220',
+        bg2 = '#152823',
+        bg3 = '#192e28',
+        bg4 = '#1d352e',
+    }
+
+    color_shifter.parse(colors.bg)
+
+    -- Desaturation variants
+    local protected_colors = { bg = true }
+
+    if opts.variant ~= nil then
+        for key, color in pairs(colors) do
+            if not protected_colors[key] then
+                colors[key] = color_shifter.shift(color, opts.variant)
+            end
+        end
+    end
+
+    local c = colors
+
+    if opts.zen_mode then
+        c.function_fg = c.fg
+        c.identifier_fg = c.seed
+        c.type = c.tree
+        c.special = c.grass
+        c.comment = c.moss
+        c.constant = c.fg
+    else
+        c.function_fg = c.grass
+        c.identifier_fg = c.fg
+        c.type = c.grass
+        c.special = c.clay
+        c.comment = c.bark
+        c.constant = c.seed
+    end
+
+    c.diff_add_bg = '#273725'
+    c.diff_change_bg = '#30362b'
+    c.diff_delete_bg = '#3a2f27'
+    c.special_char = '#7f7c66'
+
     return {
         -- Basic editor highlights
         ColorColumn = { bg = c.shade },
@@ -9,13 +65,13 @@ M.build = function(c)
         Cursor = { fg = c.bg, bg = c.fg },
         lCursor = { fg = c.bg, bg = c.seed },
         CursorIM = { link = 'Cursor' },
-        CursorColumn = { bg = c.float_bg },
-        CursorLine = { bg = c.float_bg },
+        CursorColumn = { bg = c.bg2 },
+        CursorLine = { bg = c.bg2 },
         Directory = { fg = c.moss, bold = true },
         DiffAdd = { fg = c.grass, bg = c.diff_add_bg },
         DiffChange = { bg = c.diff_change_bg },
         DiffDelete = { fg = c.clay, bg = c.diff_delete_bg },
-        DiffText = { fg = c.diff_text_bg, reverse = true },
+        DiffText = { fg = c.bg, bg = c.moss },
         DiffTextAdd = { link = 'DiffText' },
         EndOfBuffer = { link = 'NonText' },
         TermCursor = { reverse = true },
@@ -25,7 +81,7 @@ M.build = function(c)
         StderrMsg = { link = 'ErrorMsg' },
         StdoutMsg = {},
         WinSeparator = { link = 'LineNr' },
-        Folded = { fg = c.bark, bg = c.float_bg },
+        Folded = { fg = c.bark, bg = c.bg2 },
         FoldColumn = { fg = c.bark, bold = true },
         SignColumn = { fg = c.bark },
         IncSearch = { link = 'CurSearch' },
@@ -41,13 +97,13 @@ M.build = function(c)
         MoreMsg = { fg = c.tree },
         NonText = { fg = c.shade },
         Normal = { fg = c.fg, bg = c.bg },
-        NormalFloat = { bg = c.float_bg },
+        NormalFloat = { bg = c.bg2 },
         FloatBorder = { fg = c.bark, bg = c.bg },
         FloatShadow = { bg = '#051a18', blend = 80 },
-        FloatTitle = { fg = c.fg, bg = c.focus_bg, bold = true },
+        FloatTitle = { fg = c.fg, bg = c.bg3, bold = true },
         FloatFooter = { link = 'FloatTitle' },
         NormalNC = {},
-        Pmenu = { bg = c.float_bg },
+        Pmenu = { bg = c.bg2 },
         PmenuSel = { fg = c.bg, bg = c.grass, blend = 0 },
         PmenuKind = { fg = c.moss },
         PmenuKindSel = { link = 'PmenuSel' },
@@ -66,7 +122,7 @@ M.build = function(c)
         Question = { link = 'MoreMsg' },
         QuickFixLine = { link = 'Search' },
         Search = { fg = c.bg, bg = c.grass },
-        SnippetTabstop = { bg = c.focus_bg },
+        SnippetTabstop = { bg = c.bg3 },
         SnippetTabstopActive = { link = 'SnippetTabstop' },
         SpecialKey = { link = 'Special' },
         SpellBad = { undercurl = true, sp = c.clay },
@@ -81,15 +137,15 @@ M.build = function(c)
         TabLineFill = { link = 'TabLine' },
         TabLineSel = { link = 'StatusLine' },
         Title = { fg = c.fg, bold = true },
-        Visual = { fg = c.bg, bg = c.tree },
+        Visual = { fg = c.bg2, bg = c.grass },
         Whitespace = { fg = c.shade, bg = c.shadow_bg },
         WildMenu = { link = 'PmenuSel' },
         WinBar = { link = 'StatusLine' },
         WinBarNC = { link = 'StatusLineNC' },
 
         -- Syntax highlights
-        Comment = { fg = c.bark },
-        Constant = { fg = c.fg },
+        Comment = { fg = c.comment },
+        Constant = { fg = c.constant },
         String = { fg = c.rock },
         Character = { fg = c.clay },
         Number = { fg = c.seed },
@@ -113,10 +169,10 @@ M.build = function(c)
         StorageClass = { link = 'Type' },
         Structure = { link = 'Type' },
         Typedef = { link = 'Type' },
-        Special = { fg = c.special_fg },
+        Special = { fg = c.special },
         SpecialChar = { link = 'Special' },
         Tag = { link = 'Special' },
-        Delimiter = { fg = c.delimiter_fg },
+        Delimiter = { fg = c.seed },
         SpecialComment = { link = 'Special' },
         Debug = { link = 'Special' },
         Underlined = { fg = c.grass, underline = true },
