@@ -325,6 +325,7 @@ M.build = function(opts)
         BlinkCmpSource = { link = 'PmenuExtra' },
         BlinkCmpDoc = { link = 'NormalFloat' },
         BlinkCmpDocBorder = { link = 'FloatBorder' },
+        BlinkCmpDocSeparator = { fg = c.bark, bg = c.bg2 },
         BlinkCmpDocCursorline = { link = 'Visual' },
         BlinkCmpSignatureHelp = { link = 'NormalFloat' },
         BlinkCmpSignatureHelpBorder = { link = 'FloatBorder' },
