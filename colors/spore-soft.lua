@@ -1,1 +1,0 @@
-require("spore").load('soft')

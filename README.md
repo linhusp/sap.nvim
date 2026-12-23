@@ -1,4 +1,4 @@
-# spore.nvim
+# sap.nvim
 
 A warm-spectrum dark colorscheme with builtin desaturation variants, suitable for dark environments and wide gammut monitors.
 
@@ -10,15 +10,15 @@ A warm-spectrum dark colorscheme with builtin desaturation variants, suitable fo
 
 ```lua
 vim.pack.add({
-    'https://github.com/linhusp/spore.nvim',
+    'https://github.com/linhusp/sap.nvim',
 })
-vim.cmd.colorscheme('spore')
+vim.cmd.colorscheme('sap')
 ```
 
 ## Usage
 
 ```vim
-:colorscheme spore
+:colorscheme sap
 ```
 
 ## Showcase
@@ -48,7 +48,7 @@ The main focus is for treesitter and lsp highlightings. But I will sometimes add
 - [xero/miasma.nvim](https://github.com/xero/miasma.nvim)
 - [sainnhe/everforest](https://github.com/sainnhe/everforest)
 
-[default_img]: https://raw.githubusercontent.com/linhusp/spore.nvim/master/screenshots/default.png
-[soft_img]: https://raw.githubusercontent.com/linhusp/spore.nvim/master/screenshots/soft.png
-[softer_img]: https://raw.githubusercontent.com/linhusp/spore.nvim/master/screenshots/softer.png
-[softest_img]: https://raw.githubusercontent.com/linhusp/spore.nvim/master/screenshots/softest.png
+[default_img]: https://raw.githubusercontent.com/linhusp/sap.nvim/master/screenshots/default.png
+[soft_img]: https://raw.githubusercontent.com/linhusp/sap.nvim/master/screenshots/soft.png
+[softer_img]: https://raw.githubusercontent.com/linhusp/sap.nvim/master/screenshots/softer.png
+[softest_img]: https://raw.githubusercontent.com/linhusp/sap.nvim/master/screenshots/softest.png

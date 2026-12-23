@@ -1,4 +1,4 @@
-local color_shifter = require('spore.utils')
+local color_shifter = require('sap.utils')
 local M = {}
 
 M.build = function(opts)
@@ -201,6 +201,9 @@ M.build = function(opts)
         DiagnosticUnderlineOk = { underline = true, sp = c.grass },
         DiagnosticDeprecated = { strikethrough = true },
         DiagnosticUnnecessary = { underline = true },
+
+        -- Text
+        Bold = { bold = true },
 
         -- Treesitter
         ['@variable'] = { link = 'Identifier' },

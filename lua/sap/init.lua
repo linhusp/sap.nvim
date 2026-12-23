@@ -17,14 +17,14 @@ M.load = function(variant)
     vim.o.background = 'dark'
 
     if variant == nil then
-        vim.g.colors_name = 'spore'
+        vim.g.colors_name = 'sap'
     else
-        vim.g.colors_name = 'spore-' .. variant
+        vim.g.colors_name = 'sap-' .. variant
     end
 
     opts.variant = variant
 
-    local highlights = require('spore.highlights').build(opts)
+    local highlights = require('sap.highlights').build(opts)
 
     for group, hl in pairs(highlights) do
         vim.api.nvim_set_hl(0, group, hl)
