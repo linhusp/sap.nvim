@@ -43,6 +43,12 @@ The main focus is for treesitter and lsp highlightings. But I will sometimes add
 - [blink.cmp](https://github.com/Saghen/blink.cmp)
 - mason.nvim
 
+## Applications support
+
+`sap.nvim` also supports the following applications. See `extras/` for their respective themes.
+
+- btop
+
 ## Inspirations
 
 - [xero/miasma.nvim](https://github.com/xero/miasma.nvim)

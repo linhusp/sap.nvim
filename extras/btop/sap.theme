@@ -1,0 +1,69 @@
+# grass = normal activity, sand = caution, clay = critical
+
+# Main interface
+theme[main_bg]="#151e1c"
+theme[main_fg]="#b6a677"
+theme[title]="#b6a677"
+theme[hi_fg]="#bb7744"
+theme[selected_bg]="#78834b"
+theme[selected_fg]="#151e1c"
+theme[inactive_fg]="#6a6a60"
+theme[graph_text]="#a18456"
+theme[meter_bg]="#45473e"
+
+# Box accents
+theme[proc_misc]="#5f875f"
+theme[cpu_box]="#78834b"
+theme[mem_box]="#5f875f"
+theme[net_box]="#77644b"
+theme[proc_box]="#bb7744"
+theme[div_line]="#45473e"
+
+# Temperature
+theme[temp_start]="#5f875f"
+theme[temp_mid]="#b8944e"
+theme[temp_end]="#bb7744"
+
+# CPU load
+theme[cpu_start]="#7c8b6d"
+theme[cpu_mid]="#78834b"
+theme[cpu_end]="#bb7744"
+
+# Memory and disk meters
+theme[free_start]="#5f875f"
+theme[free_mid]="#7c8b6d"
+theme[free_end]="#78834b"
+
+theme[cached_start]="#77644b"
+theme[cached_mid]="#6a6a60"
+theme[cached_end]="#a18456"
+
+theme[available_start]="#7c8b6d"
+theme[available_mid]="#5f875f"
+theme[available_end]="#78834b"
+
+theme[used_start]="#7c8b6d"
+theme[used_mid]="#b8944e"
+theme[used_end]="#bb7744"
+
+# Network activity stays in earthy tones; clay is reserved for critical emphasis
+theme[download_start]="#5f875f"
+theme[download_mid]="#7c8b6d"
+theme[download_end]="#78834b"
+
+theme[upload_start]="#77644b"
+theme[upload_mid]="#a18456"
+theme[upload_end]="#b8944e"
+
+# Process usage: higher usage moves toward clay
+theme[process_start]="#78834b"
+theme[process_mid]="#b8944e"
+theme[process_end]="#bb7744"
+
+# Process states
+theme[proc_pause_bg]="#77644b"
+theme[proc_follow_bg]="#5f875f"
+theme[proc_banner_bg]="#b8944e"
+theme[proc_banner_fg]="#151e1c"
+theme[followed_bg]="#5f875f"
+theme[followed_fg]="#151e1c"
