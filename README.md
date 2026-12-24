@@ -48,6 +48,7 @@ The main focus is for treesitter and lsp highlightings. But I will sometimes add
 `sap.nvim` also supports the following applications. See `extras/` for their respective themes.
 
 - btop
+- foot
 
 ## Inspirations
 
